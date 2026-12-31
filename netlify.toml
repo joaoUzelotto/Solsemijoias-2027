@@ -1,0 +1,5 @@
+"$schema" = "https://open-api.netlify.com/netlify.schema.json"
+
+# Must match the name of the folder that contains index.html.
+[build]
+  publish = "sol-semijoias-2027"
